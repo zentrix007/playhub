@@ -3,6 +3,6 @@ import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: '/playhub/',
+  base: process.env.GITHUB_ACTIONS === 'true' ? '/playhub/' : '/',
   plugins: [react()],
 })
