@@ -120,9 +120,9 @@ function App() {
   return (
     <div className="app">
       <header className="topbar">
-        <a className="brand" href="#" aria-label="PlayHub home">
+        <a className="brand" href="#" aria-label="Play Fun home">
           <span className="brand-mark"><span>▶</span></span>
-          <span>Play<span>Hub</span></span>
+          <span>Play<span>Fun</span></span>
         </a>
         <nav className="main-nav" aria-label="Main navigation">
           <a className="active" href="#popular">Home</a>
